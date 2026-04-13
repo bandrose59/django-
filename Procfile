@@ -1,0 +1,1 @@
+web: gunicorn student_mis_project.wsgi
